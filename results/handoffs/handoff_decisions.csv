@@ -13,7 +13,7 @@ scot_09_10,7,duloxetine,yes,"States that duloxetine, switched away from at row 6
 scot_09_11,12,ferrous fumarate,yes,"States that ferrous fumarate, stopped at row 11, has already been discontinued."
 scot_09_12,17,paracetamol,yes,"Names paracetamol, switched in at row 14, as the non-opioid analgesia that continues during the taper."
 scot_09_12,17,lidocaine,yes,"Names topical lidocaine, switched in at row 15, as the non-opioid analgesia that continues during the taper."
-scot_09_18,7,memantine,yes,"States that memantine, added at row 4, has also been added."
+scot_09_18,7,memantine,no,Not counted in the locked handoff set: the replace names memantine but does not use the earlier add as a chart fact that shapes the draft (locked table keeps only the donepezil dose reduction at order 8).
 scot_09_18,8,memantine,yes,"Continues cognitive therapy alongside memantine, added at row 4."
 scot_09_21,14,clarithromycin,yes,"States that clarithromycin, added at row 8, was added, and escalates the remaining IV coverage."
 scot_09_21,15,clarithromycin,yes,"Names the simvastatin interaction with clarithromycin, which exists only because row 8 added it."

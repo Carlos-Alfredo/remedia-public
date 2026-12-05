@@ -1,6 +1,8 @@
 # Methodology
 
-Documents the prompts and flags used by RemedIA (not executable pipeline code).
+Prompt structure and the locked flag→verb map. Not executable code.
 
-- [`prompts/`](prompts/) — how each agent call is assembled (roles, segments, CONTEXT blocks). Full prompt strings remain in private source.
-- [`catalog/flag_action_catalog.csv`](catalog/flag_action_catalog.csv) — each detection flag’s locked verb (`v(f)`).
+| Path | Contents |
+|------|----------|
+| [`prompts/`](prompts/) | Role × segment maps and CONTEXT block IDs. Full prompt strings stay in private source. |
+| [`catalog/flag_action_catalog.csv`](catalog/flag_action_catalog.csv) | Each detection flag’s locked verb (`primary_action`). |
