@@ -23,7 +23,6 @@ Block IDs below are the composer’s canonical names. Headers are the human-visi
 | `associated_comorbidities` | `ASSOCIATED COMORBIDITY ENRICHED RESEARCH:` | Comorbidity constraints |
 | `enriched_disease` | `ENRICHED DISEASE DATA` | Health-problem / indication disease slice |
 | `guidelines` | `CLINICAL GUIDELINE` | Rendered guideline (generation-oriented) |
-| `test_assessment` / `symptom_assessment` / `risk_assessment` | `FOCUS … ASSESSMENT:` | Compressed focus evidence (when produced) |
 | `all_other_meds` | `ALL OTHER PATIENT MEDICATIONS (names only):` | Fallback names when chart block absent |
 | `regimen_names` | `FULL CURRENT REGIMEN` | Fallback when chart pharmacotherapy missing |
 | `prior_recommendations` | `RECOMMENDATION HISTORY (accepted this run):` | Earlier acceptances this wave |
@@ -32,8 +31,6 @@ Block IDs below are the composer’s canonical names. Headers are the human-visi
 | `baseline_high_risk_ddi` | `HIGH-RISK BASELINE DDI…` | Major/contraindicated pairs for relevant meds |
 | `prm2_regimen_coverage` | `REGIMEN COVERAGE FOR THIS HEALTH PROBLEM…` | Deterministic coverage monitor for pass 2 |
 | `phase2_resolution` | `PHASE 2 RESOLUTION` | Generation-oriented resolution guidance (alongside ACTION) |
-| `stewardship_hint` | Stewardship / consolidation hint | Prefer `combination_candidates` when both exist |
-| `intra_wave` | *(retired as a parallel channel)* | Folded into live chart pharmacotherapy |
 
 ## Stance × block intensity (summary)
 

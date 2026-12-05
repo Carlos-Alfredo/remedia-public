@@ -7,7 +7,8 @@ How to check the Access article’s archive claims against this tree.
 | Three folders: methodology, results, dataset | Root layout | Present |
 | Prompt-sheet maps | `methodology/prompts/` | Present; structural maps, not full prompt bodies |
 | Flag→verb catalog \(v(f)\) | `methodology/catalog/flag_action_catalog.csv` | Present (`dtp_flag` → `primary_action`) |
-| Prompt sheet names critics; no policy for undoing an accepted draft | Critics in `methodology/prompts/03_detection.md`, `04_recommendation.md`; no undo/rollback procedure in those sheets | Critics present; undo policy absent |
+| Prompt sheet names critics; no policy for undoing an accepted draft | Critics in `methodology/prompts/03_detection.md`, `04_recommendation.md`; no undo procedure in those sheets | Critics present; undo policy absent |
+| COORD / PRM used on experiment path | `methodology/prompts/00_architecture.md` and `01_role_matrix.md` (freeze `57014fe1`) | COORD on recommendation (+ detection critic pass 2); PRM on detection (omit pass 4); not swapped across phases |
 | Four specialist labels before Correct∪Acceptable fusion | `results/rows_*.csv` column `rec_evaluation` (Correct / Acceptable / Debatable / Incorrect). RemedIA also has `dtp_evaluation` | Present |
 | 305 RemedIA rows; 213 changes / 92 keeps | `results/rows_remedia.csv` (`action_class`) | 305 rows; 25 cases (no graded RemedIA rows for `scot_09_15`; article: 25 notes with RemedIA output) |
 | 306 baseline rows; case 15 untied keep excluded from share denominators | `results/rows_baseline.csv`; drop `scot_09_15` order 1 | Present |

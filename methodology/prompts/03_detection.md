@@ -1,58 +1,55 @@
 # Detection prompts (phase 1)
 
-**Goal of the family:** identify a drug-therapy problem (DTP) and cause flag for the current focus. **No treatment verb.**
+Identify a drug-therapy problem (DTP) and cause flag for the current focus. No treatment verb.
 
-## Roles
+Freeze builders: `build_prm1_hp_detection_prompt`, `build_prm2_health_problem_detection_prompt`, `build_prm_detection_prompt`, `_build_detection_critic_prompt` (code parent `57014fe1`).
 
-### `detection_actor`
+## `detection_actor`
 
 | Segment | What is inserted |
 |---------|------------------|
-| **DEFAULT** | Phase-1 detection contract: cause only; ignore catalog-stamped verbs if they appear |
-| **FOCUS** | Target framing for this focus (HP / prevention / symptomatic / medication line) |
-| **SCOPE** | Pass bounds and research-field pointers for this Minnesota cause class |
-| **COORD** | O — same-wave / prior-acceptance sequencing when history triggers fire (common on med-scoped multi-indication prompts) |
-| **PRM** | O — category calibration (scope-exit, etc.); omitted when empty |
+| **DEFAULT** | Phase-1 detection contract: cause only |
+| **FOCUS** | Target framing for this focus |
+| **SCOPE** | Pass bounds for this cause class |
+| **COORD** | — not called on these builders |
+| **PRM** | O — `build_prm_detection_calibration_segment`; omitted when the body is empty (pass 4) |
 | **ACTION** | — |
 | **FLAG** | — |
-| **CONTEXT** | Chart + enrichment blocks from the detection-actor manifest (see [`05_context_blocks.md`](05_context_blocks.md)) |
-| **OUTPUT** | Detection JSON schema (flag, causes, four-field explanation, evidence) |
+| **CONTEXT** | Chart + enrichment blocks (see [`05_context_blocks.md`](05_context_blocks.md)) |
+| **OUTPUT** | Detection JSON schema |
 
-### `detection_revision_actor`
+## `detection_revision_actor`
 
-Same overlays as the first actor; **DEFAULT** swaps to the revision contract. **CONTEXT** is inherited from the first actor attempt.
+Same clinical overlays as the first actor; **DEFAULT** swaps to the revision contract. **CONTEXT** inherited. Still no COORD.
 
-### `detection_critic`
+## `detection_critic`
 
 | Segment | What is inserted |
 |---------|------------------|
-| **DEFAULT** | Phase-1 critic contract: evaluate identification only |
-| **FOCUS** / **SCOPE** / **COORD** / **PRM** | Same overlay pattern as actor (COORD/PRM optional) |
-| **FLAG** | O — cause-fit nuance when the locked `dtp_flag` has critic text |
+| **DEFAULT** | Phase-1 critic contract |
+| **FOCUS** / **SCOPE** | Same pattern as actor |
+| **COORD** | O — `build_coord_trigger_segment(..., phase="detection")`; non-empty only on pass 2 on this path |
+| **PRM** | O — same calibration source as the actor; empty on pass 4 |
+| **FLAG** | O — cause-fit nuance when the locked flag has critic text |
 | **ACTION** | — |
-| **CONTEXT** | Inherited first-actor CONTEXT when available; else a lean critic composition |
-| **OUTPUT** | Critic JSON: `fact_error` / `logic_error` (+ explanations) |
+| **CONTEXT** | Inherited first-actor CONTEXT when available |
+| **OUTPUT** | Critic JSON: `fact_error` / `logic_error` |
 
-Canonical instruction order for the critic block:
+Critic instruction order: `DEFAULT → FOCUS → SCOPE → COORD → PRM → FLAG → OUTPUT`.
 
-`DEFAULT → FOCUS → SCOPE → COORD → PRM → FLAG → OUTPUT`
+## Pass-dependent content
 
-(`CONTEXT` is supplied around that instruction block.)
-
-## Pass-dependent content (same skeleton)
-
-Pass number changes FOCUS/SCOPE/PRM/CONTEXT **bodies**, not which segment slots exist. Examples:
-
-| Pass focus (manuscript Table “Prompt additions by pass”) | Typical CONTEXT emphasis |
-|----------------------------------------------------------|--------------------------|
-| 1 — medication line | Linked problems, sibling lines, history; combination / stewardship hints when relevant |
-| 2 — diagnosis or prevention gap | Regimen coverage, prior adds, care facts |
-| 3 — line (effectiveness) | Indications, sibling lines, med enrichment |
-| 4 / 6 — dose | Current dose, renal/hepatic limits, dose labs |
-| 5 — adverse reaction | Adverse-effect profile, sibling agents |
-| 7 — adherence | Adherence barriers, timing, siblings |
+| Pass | Typical CONTEXT emphasis | PRM calibration on this path |
+|------|--------------------------|------------------------------|
+| 1 | Linked problems, sibling lines, history | Non-empty |
+| 2 | Regimen coverage, prior adds | Non-empty; critic COORD can fire |
+| 3 | Indications, sibling lines | Non-empty |
+| 4 | Current dose, organ limits | Empty → PRM segment omitted |
+| 5 | Adverse-effect profile | Non-empty |
+| 6 | Dose intensity vs risk | Non-empty |
+| 7 | Adherence barriers | Non-empty |
 
 ## Hard exclusions
 
-- No **ACTION** segment (verb lock belongs to phase 2).
+- No **ACTION** segment.
 - Critic must not invent treatment recommendations.
