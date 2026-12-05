@@ -1,7 +1,9 @@
-# Vignette data
+# Dataset provenance
 
-The files in `clinical_notes/` are **public teaching vignettes** from the Scottish Government Polypharmacy Guidance (Open Government Licence). They do not contain identifiable patient health information.
+`clinical_notes/scot_09_01.txt` … `scot_09_26.txt` are **public teaching vignettes** from the Scottish Government *Polypharmacy Guidance* (Open Government Licence).
 
-This repository does not redistribute the full Scottish guidance PDF; only the vignette text reused in our evaluation is included.
+- **Publisher / source:** Scottish Government (not this repository’s authors).  
+- **Use here:** evaluation inputs for the RemedIA Access study.  
+- **Not included:** the full guidance PDF or any identifiable patient records.
 
-No institutional review board approval was required for secondary use of these published teaching cases.
+Secondary use of these published teaching cases did not require institutional review. That exemption does not cover future use of real patient notes.

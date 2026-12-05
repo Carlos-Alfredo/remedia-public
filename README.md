@@ -1,47 +1,35 @@
-# RemedIA — public evaluation artifacts
+# RemedIA public archive
 
-Companion archive for the IEEE Access manuscript on RemedIA (cause-locked pharmacotherapy workup).
+Supplementary materials for the IEEE Access article on RemedIA (cause-locked pharmacotherapy workup).
 
-**Repository:** [github.com/Carlos-Alfredo/remedia-public](https://github.com/Carlos-Alfredo/remedia-public)
+**Arms:** RemedIA vs an Ong-inspired per-medication baseline.  
+**Cite:** `https://github.com/Carlos-Alfredo/remedia-public` (`remediapublic` in the article bibliography).
 
-**Compared arms:** RemedIA vs an Ong-inspired per-medication single-prompt baseline.
-
-**Not published here:** private RemedIA source (`med-agents`) and full per-run `llm_io.jsonl` trees.
-
----
-
-## Manuscript → file index (Access)
-
-Every `\cite{remediapublic}` / Supplementary Materials / Data availability pointer maps here:
-
-| Manuscript claim | Path |
-|------------------|------|
-| Graded recommendation rows (four labels) | [`evaluation/derived/rows_remedia.csv`](evaluation/derived/rows_remedia.csv) · [`rows_baseline.csv`](evaluation/derived/rows_baseline.csv) |
-| Evaluation tables | [`evaluation/tables/`](evaluation/tables/) |
-| Specialist workbooks | [`specialist_workbooks/`](specialist_workbooks/) |
-| Flag → action catalog | [`methods/catalog/flag_action_catalog.csv`](methods/catalog/flag_action_catalog.csv) |
-| Prompt sheet (roles × segments) | [`methods/prompts/`](methods/prompts/) |
-| Handoff script, candidates, decisions | [`evaluation/handoffs/`](evaluation/handoffs/) |
-| Figure sources used in the Access PDF | [`figures/`](figures/) (chart construction, PW overview/loop, Correct/Unaccepted pairs, case-4 handoff) |
-| Teaching vignettes (`scot_09_01`–`26`) | [`vignettes/clinical_notes/`](vignettes/clinical_notes/) |
-
----
+Private pipeline source is not included.
 
 ## Layout
 
-```
-specialist_workbooks/     Graded Excel returned by the specialist
-evaluation/derived/       One CSV row per recommendation
-evaluation/handoffs/      Later recommendations that use an earlier acceptance
-evaluation/tables/        Aggregates backing Results
-vignettes/clinical_notes/ Input notes scot_09_01–26
-methods/catalog/          Flag → verb catalog
-methods/prompts/          Prompt sheet: roles, segments, CONTEXT blocks
-figures/                  Manuscript figure sources
-```
+| Folder | Contents |
+|--------|----------|
+| [`methodology/`](methodology/) | Prompt-sheet maps and flag→verb catalog |
+| [`results/`](results/) | Graded recommendation rows and handoff decisions |
+| [`vignettes/`](vignettes/) | Teaching notes used as evaluation input (not authored here) |
 
----
+## Methodology
 
-## Citation
+| Path | Role |
+|------|------|
+| [`methodology/prompts/`](methodology/prompts/) | Structural map of agent roles, prompt segments, and CONTEXT blocks (not full prompt bodies) |
+| [`methodology/catalog/flag_action_catalog.csv`](methodology/catalog/flag_action_catalog.csv) | Flag → allowed action assignment |
 
-Cite `https://github.com/Carlos-Alfredo/remedia-public` (`remediapublic` in the manuscript bibliography).
+## Results
+
+| Path | Role |
+|------|------|
+| [`results/rows_remedia.csv`](results/rows_remedia.csv) | 305 RemedIA rows with four-label specialist grades |
+| [`results/rows_baseline.csv`](results/rows_baseline.csv) | 306 baseline rows with specialist grades |
+| [`results/handoffs/`](results/handoffs/) | Handoff candidates, keep/reject decisions with reasons, and summary counts |
+
+## Dataset notes
+
+Teaching vignettes under `vignettes/clinical_notes/` come from the Scottish Government Polypharmacy Guidance (Open Government Licence). This archive redistributes only the vignette texts used in the evaluation. See [`vignettes/DATA_NOTICE.md`](vignettes/DATA_NOTICE.md). The guidance itself is cited in the article; we are not the data publisher.
