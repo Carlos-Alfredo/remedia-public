@@ -1,7 +1,11 @@
 # Results
 
-Row-level evaluation outputs for the Access article.
+Evaluation outputs for the Access article.
 
-- `rows_remedia.csv` / `rows_baseline.csv` — one graded recommendation per row (labels before Correct∪Acceptable fusion).
-- `handoffs/` — later drafts that name an earlier acceptance; candidates, decisions with reasons, and summary counts.
-- `gaps.csv` — optional gap list derived from the graded rows.
+| Path | Contents |
+|------|----------|
+| `rows_remedia.csv` / `rows_baseline.csv` | One graded recommendation per row (labels before Correct∪Acceptable fusion) |
+| `handoffs/` | Later drafts that name an earlier acceptance; candidates, decisions with reasons, summary |
+| `care_plans/remedia.xlsx` | Raw RemedIA care-plan export; one sheet per case |
+| `care_plans/baseline.xlsx` | Raw baseline care-plan export; one sheet per case |
+| `gaps.csv` | Optional gap list from the graded rows |

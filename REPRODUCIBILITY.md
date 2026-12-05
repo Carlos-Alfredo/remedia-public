@@ -9,5 +9,7 @@ Locked evaluation values cited in the Access article.
 | Keep\|discontinue 51.5% vs 72.8% | Same row files |
 | 20 handoffs in 14 notes | `results/handoffs/handoff_summary.csv` and `handoff_decisions.csv` |
 | Flag→verb map | `methodology/catalog/flag_action_catalog.csv` |
+| Raw per-case care plans | `results/care_plans/remedia.xlsx`, `results/care_plans/baseline.xlsx` |
+| Dataset notes | `dataset/clinical_notes/` |
 
 Share denominators use medication-tied baseline rows as in the article.
