@@ -6,7 +6,7 @@ How to check the Access article’s archive claims against this tree.
 |------------------|---------------------|--------|
 | Three folders: methodology, results, dataset | Root layout | Present |
 | Prompt-sheet maps | `methodology/prompts/` | Present; structural maps, not full prompt bodies |
-| Flag→verb catalog \(v(f)\) | `methodology/catalog/flag_action_catalog.csv` | Present (`dtp_flag` → `primary_action`) |
+| Flag→verb catalog \(v(f)\); flags per PRM | `methodology/catalog/prm_flag_action_map.md` and `flag_action_catalog.csv` (freeze `57014fe1`, PRMs 1–7) | Present; every graded RemedIA `flag` is in the map and its `action_class` is in `allowed_actions` |
 | Prompt sheet names critics; no policy for undoing an accepted draft | Critics in `methodology/prompts/03_detection.md`, `04_recommendation.md`; no undo procedure in those sheets | Critics present; undo policy absent |
 | COORD / PRM used on experiment path | `methodology/prompts/00_architecture.md` and `01_role_matrix.md` (freeze `57014fe1`) | COORD on recommendation (+ detection critic pass 2); PRM on detection (omit pass 4); not swapped across phases |
 | Four specialist labels before Correct∪Acceptable fusion | `results/rows_*.csv` column `rec_evaluation` (Correct / Acceptable / Debatable / Incorrect). RemedIA also has `dtp_evaluation` | Present |

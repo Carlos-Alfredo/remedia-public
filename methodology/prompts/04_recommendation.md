@@ -13,7 +13,7 @@ Freeze assembler: `_assemble_locked_phase2_bundle` (code parent `57014fe1`).
 | **SCOPE** | Pass / module bounds |
 | **COORD** | O — `build_coord_trigger_segment` from history triggers; always non-empty on pass 2 |
 | **PRM** | — not assembled in phase 2 |
-| **ACTION** | Y — lock / allowlist for `v(f)` |
+| **ACTION** | Y — stamped primary from the flag map, plus allowlist when the freeze catalog lists more than one verb (see [`../catalog/prm_flag_action_map.md`](../catalog/prm_flag_action_map.md)) |
 | **FLAG** | O — flag addendum when catalog triggers fire |
 | **CONTEXT** | Generation-actor blocks + phase-1 result facts |
 | **OUTPUT** | Recommendation JSON schema |

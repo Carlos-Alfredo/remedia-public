@@ -6,7 +6,7 @@ Three folders:
 
 | Folder | Open this for |
 |--------|----------------|
-| [`methodology/`](methodology/) | Prompt-sheet maps and the flag→verb catalog |
+| [`methodology/`](methodology/) | Prompt-sheet maps and the PRM → flag → action catalog |
 | [`results/`](results/) | Graded rows, handoff decisions, raw care-plan exports (both arms) |
 | [`dataset/`](dataset/) | The 26 teaching notes used as evaluation input |
 
