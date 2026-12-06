@@ -1,10 +1,10 @@
 # Flag → action catalog
 
-Taken from git `57014fe1`, the revision that produced run `scottish_polypharmacy_full_20261014`.
+From git `57014fe1` (run `scottish_polypharmacy_full_20261014`).
 
 | File | Contents |
 |------|----------|
-| [`prm_flag_action_map.md`](prm_flag_action_map.md) | By PRM: each `dtp_flag`, primary verb, and any other allowed verbs |
-| [`flag_action_catalog.csv`](flag_action_catalog.csv) | Same rows as CSV (`allowed_actions` separated by `|`; `defer_to_prm` when the flag only points to a later pass) |
+| [`prm_flag_action_map.md`](prm_flag_action_map.md) | By PRM: each `dtp_flag` and its stamped verb |
+| [`flag_action_catalog.csv`](flag_action_catalog.csv) | Same rows as CSV |
 
-Pulled from `FLAG_TO_ACTIONS` / `FLAG_DEFER_TO_PRM` in `prm_dtp_catalog.py` at that revision. PRM 8 is left out because that run never scheduled it. Phase 2 may use any verb in `allowed_actions`; the first one is what detection stamps.
+Each flag has one action: the verb `v(f)` stamped into phase 2. Taken from the first entry of `FLAG_TO_ACTIONS` in `prm_dtp_catalog.py` at that revision (`dtp_locked_actions` keeps only that verb). `defer_to_prm` is set when the flag’s action is `none` and the finding is left for a later pass. PRM 8 is left out; that run did not schedule it.
