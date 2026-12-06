@@ -1,10 +1,10 @@
 # Methodology
 
-Prompt structure and the locked flag→verb map for the Access RemedIA experiment
-(`scottish_polypharmacy_full_20261014`, code parent `57014fe1`). Not executable code.
+How RemedIA was prompted for the Access run `scottish_polypharmacy_full_20261014`
+(git `57014fe1`). This folder is documentation only.
 
 | Path | Contents |
 |------|----------|
-| [`prompts/`](prompts/) | Role × segment maps and CONTEXT block IDs for that run. Full prompt strings stay private. |
-| [`catalog/prm_flag_action_map.md`](catalog/prm_flag_action_map.md) | PRM → `dtp_flag` → locked verbs |
-| [`catalog/flag_action_catalog.csv`](catalog/flag_action_catalog.csv) | Machine-readable twin of that map |
+| [`prompts/`](prompts/) | Which segments each role got on that run. The full prompt text is not published. |
+| [`catalog/prm_flag_action_map.md`](catalog/prm_flag_action_map.md) | Each PRM’s `dtp_flag` values and locked verbs |
+| [`catalog/flag_action_catalog.csv`](catalog/flag_action_catalog.csv) | Same map as a spreadsheet |

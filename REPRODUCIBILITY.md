@@ -6,9 +6,9 @@ How to check the Access article’s archive claims against this tree.
 |------------------|---------------------|--------|
 | Three folders: methodology, results, dataset | Root layout | Present |
 | Prompt-sheet maps | `methodology/prompts/` | Present; structural maps, not full prompt bodies |
-| Flag→verb catalog \(v(f)\); flags per PRM | `methodology/catalog/prm_flag_action_map.md` and `flag_action_catalog.csv` (freeze `57014fe1`, PRMs 1–7) | Present; every graded RemedIA `flag` is in the map and its `action_class` is in `allowed_actions` |
-| Prompt sheet names critics; no policy for undoing an accepted draft | Critics in `methodology/prompts/03_detection.md`, `04_recommendation.md`; no undo procedure in those sheets | Critics present; undo policy absent |
-| COORD / PRM used on experiment path | `methodology/prompts/00_architecture.md` and `01_role_matrix.md` (freeze `57014fe1`) | COORD on recommendation (+ detection critic pass 2); PRM on detection (omit pass 4); not swapped across phases |
+| Flag→verb catalog \(v(f)\); flags per PRM | `methodology/catalog/prm_flag_action_map.md` and `flag_action_catalog.csv` (git `57014fe1`, PRMs 1–7) | Every graded RemedIA `flag` is in the map; `action_class` is in `allowed_actions` |
+| Prompt sheet names critics; no rule for undoing an accepted draft | `methodology/prompts/03_detection.md`, `04_recommendation.md` | Critics are listed; no undo rule |
+| COORD / PRM on that run | `methodology/prompts/00_architecture.md`, `01_role_matrix.md` | COORD on recommendation (and detection critic on pass 2); PRM on detection (skipped on pass 4 when empty) |
 | Four specialist labels before Correct∪Acceptable fusion | `results/rows_*.csv` column `rec_evaluation` (Correct / Acceptable / Debatable / Incorrect). RemedIA also has `dtp_evaluation` | Present |
 | 305 RemedIA rows; 213 changes / 92 keeps | `results/rows_remedia.csv` (`action_class`) | 305 rows; 25 cases (no graded RemedIA rows for `scot_09_15`; article: 25 notes with RemedIA output) |
 | 306 baseline rows; case 15 untied keep excluded from share denominators | `results/rows_baseline.csv`; drop `scot_09_15` order 1 | Present |

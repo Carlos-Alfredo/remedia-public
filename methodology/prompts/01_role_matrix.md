@@ -1,6 +1,6 @@
 # Role × segment matrix
 
-Access experiment path only (`scottish_polypharmacy_full_20261014`, code parent `57014fe1`): PRM passes 1–7 after chart extract/link. Marks: **Y** usual, **O** optional/trigger-gated or empty-omitted, **—** not wired on this path, **U** unlabeled prose (not a `## SEGMENT` wrapper).
+Run `scottish_polypharmacy_full_20261014` (git `57014fe1`): PRM passes 1–7 after chart extract/link. Marks: **Y** usual, **O** only when content fires or is non-empty, **—** not wired on this path, **U** unlabeled prose (not a `## SEGMENT` wrapper).
 
 ## Chart construction (outside PRM `ROLE_*` set)
 

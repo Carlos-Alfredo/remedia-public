@@ -1,6 +1,6 @@
 # Prompt architecture
 
-Every PRM workup model call on the Access experiment path is one template whose labeled parts appear in a fixed order. Empty parts are omitted. The manuscript names these as Default, Focus, Scope, Coordination, PRM (DTP-fields calibration), Action, Flag, Context, and Output.
+Every PRM workup model call on this run is one template whose labeled parts appear in a fixed order. Empty parts are omitted. The manuscript names these as Default, Focus, Scope, Coordination, PRM (DTP-fields calibration), Action, Flag, Context, and Output.
 
 In the live assembler each part is emitted as:
 
@@ -25,7 +25,7 @@ In the live assembler each part is emitted as:
 | **CONTEXT** | Clinical and enrichment evidence | Process contracts, ACTION locks, OUTPUT schemas |
 | **OUTPUT** | Return contract | DEFAULT process, FOCUS, SCOPE, COORD, PRM, ACTION |
 
-## Assembly rules (experiment path)
+## Assembly rules
 
 1. **First actor builds `CONTEXT` once** for an attempt. Critics and revision actors inherit that `## SEGMENT [CONTEXT]` string.
 2. **Empty overlay → omitted.** A missing COORD or PRM header is normal when the builder returns an empty body.

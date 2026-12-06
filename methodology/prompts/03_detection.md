@@ -2,7 +2,7 @@
 
 Identify a drug-therapy problem (DTP) and cause flag for the current focus. No treatment verb.
 
-Freeze builders: `build_prm1_hp_detection_prompt`, `build_prm2_health_problem_detection_prompt`, `build_prm_detection_prompt`, `_build_detection_critic_prompt` (code parent `57014fe1`).
+Builders on that run (git `57014fe1`): `build_prm1_hp_detection_prompt`, `build_prm2_health_problem_detection_prompt`, `build_prm_detection_prompt`, `_build_detection_critic_prompt`.
 
 ## `detection_actor`
 

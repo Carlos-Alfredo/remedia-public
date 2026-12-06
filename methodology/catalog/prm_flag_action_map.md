@@ -1,7 +1,8 @@
 # PRM → dtp_flag → action
-Access experiment freeze: code parent `57014fe1` (`scottish_polypharmacy_full_20261014`).
-Source: `FLAG_TO_ACTIONS` / `FLAG_DEFER_TO_PRM` in `prm_dtp_catalog.py` at that revision. PRM 8 is omitted (not on the run schedule).
-Machine-readable twin: [`flag_action_catalog.csv`](flag_action_catalog.csv).
+
+From git `57014fe1` (run `scottish_polypharmacy_full_20261014`): `FLAG_TO_ACTIONS` and `FLAG_DEFER_TO_PRM` in `prm_dtp_catalog.py`. PRM 8 is left out; that run did not schedule it.
+
+CSV copy: [`flag_action_catalog.csv`](flag_action_catalog.csv).
 
 ## PRM 1 — unnecessary drug therapy
 | dtp_flag | primary_action | allowed_actions | defer_to_prm |
