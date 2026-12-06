@@ -73,6 +73,16 @@ ACTION TEMPLATE (increase_dosage):
   return an empty recommendations array instead.
 ```
 
+## `none`
+
+```text
+ACTION LOCK: action=none.
+
+ACTION TEMPLATE (none):
+- Do not propose a regimen change for this PRM.
+- Prefer skipping High-tier generation; if emitting a row, use action "none" and justify deferral in causal_explanation.
+```
+
 ## `optimize`
 
 ```text

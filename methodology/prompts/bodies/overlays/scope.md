@@ -16,8 +16,8 @@ Emitted as `## SEGMENT [SCOPE]` when non-empty.
 
 ```text
 ## SEGMENT [SCOPE]
-- Unit under review: pharmacotherapy for {health_problem} and its linked regimen as a whole (not one drug in isolation).
-- Judge only agents linked to this health problem; other chart medications are background context.
+- Unit under review: acquisition of drug therapy for {health_problem} (linked regimen evaluated as a whole, not one drug in isolation).
+- Do not pivot to a different health problem or to disease-modifying therapy outside this acquisition scope.
 ```
 
 ## Pass 3 (detection)
