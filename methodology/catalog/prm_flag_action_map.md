@@ -1,6 +1,6 @@
 # PRM → dtp_flag → action
 
-From git `57014fe1` (run `scottish_polypharmacy_full_20261014`). Each flag maps to one stamped verb `v(f)`. Phase 2 is locked to that verb; secondary catalog alternatives are not used on this run.
+From git `57014fe1` (run `scottish_polypharmacy_full_20261014`). Each flag maps to one stamped verb `v(f)`; phase 2 is locked to that verb.
 
 CSV: [`flag_action_catalog.csv`](flag_action_catalog.csv).
 
