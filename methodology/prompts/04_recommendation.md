@@ -39,3 +39,5 @@ Share inherited **CONTEXT** and optional **FLAG**. They do not open FOCUS / SCOP
 3. **Updated chart state** — earlier acceptances via chart / prior-rec blocks inside CONTEXT.
 
 Deterministic ActionFit / format checks sit beside these critics in code (`Gate`); they are not LLM roles.
+
+Bodies for these roles: [`bodies/defaults/`](bodies/defaults/), ACTION in [`bodies/action/templates.md`](bodies/action/templates.md), FLAG in [`bodies/flag/`](bodies/flag/), recommendation OUTPUT in [`bodies/output/recommendation.md`](bodies/output/recommendation.md).

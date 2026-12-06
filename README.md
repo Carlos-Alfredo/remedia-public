@@ -4,7 +4,7 @@ Supplementary materials for the IEEE Access article on RemedIA (`remediapublic` 
 
 | Folder | What is here |
 |--------|----------------|
-| [`methodology/`](methodology/) | Prompt segment maps and the PRM → flag → action catalog |
+| [`methodology/`](methodology/) | Prompt segment maps, prompt bodies for the reported run, and the PRM → flag → action catalog |
 | [`results/`](results/) | Graded rows, handoffs, and raw care-plan exports for both arms |
 | [`dataset/`](dataset/) | The 26 teaching notes used as inputs |
 

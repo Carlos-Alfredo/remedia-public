@@ -53,3 +53,5 @@ Critic instruction order: `DEFAULT → FOCUS → SCOPE → COORD → PRM → FLA
 
 - No **ACTION** segment.
 - Critic must not invent treatment recommendations.
+
+Bodies for these roles: [`bodies/defaults/`](bodies/defaults/), overlays under [`bodies/overlays/`](bodies/overlays/), calibration in [`bodies/prm_calibration/`](bodies/prm_calibration/), detection OUTPUT in [`bodies/output/detection.md`](bodies/output/detection.md).
