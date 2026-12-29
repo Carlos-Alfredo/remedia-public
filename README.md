@@ -8,4 +8,4 @@ Supplementary materials for the IEEE Access article on RemedIA (`remediapublic` 
 | [`results/`](results/) | Graded rows, handoffs, and raw care-plan exports for both arms |
 | [`dataset/`](dataset/) | The 26 teaching notes used as inputs |
 
-Pipeline source code is private. For numbers cited in the paper, see [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md).
+The source code of RemedIA is private and available upon request. For numbers cited in the paper, see [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md).
