@@ -6,7 +6,7 @@ Pipeline order: **extract buckets → link relations → (optional enrich) → P
 
 ## Extract — Collect / Check per bucket
 
-Each structured bucket runs a Collect–Check loop (up to a fixed round cap). The note text is the primary injected artifact.
+Each structured bucket runs a Collect–Check loop (up to 6 rounds). The note text is the primary injected artifact. Full wording: [`bodies/extraction/`](bodies/extraction/README.md).
 
 | Call site (pattern) | Role | Structural items inserted |
 |---------------------|------|---------------------------|
@@ -16,14 +16,17 @@ Each structured bucket runs a Collect–Check loop (up to a fixed round cap). Th
 | `…course.collect` / `.check` | Course / issues list | Note + current accepted issues |
 | `…prevention.collect` / `.check` (+ `.review`) | Prevention list | Note + current accepted preventions |
 | `…exam.collect` / `.check` | Exams / labs / vitals | Note + current accepted exams |
+| `vf.extract.exam.band` | Exam banding | Accepted exam names and values |
 | `…care_facts.collect` / `.check` | Care facts | Note + current accepted care facts |
 | `…mar.collect` / `.check` | Medication lines (MAR) | Note + current accepted medication lines |
 
 **Buckets** (canonical set): diagnoses, history, course, prevention, exams, care_facts, medications.
 
-**Labeling:** light `DEFAULT` / `FOCUS` / `OUTPUT` / `CONTEXT` via `plain_segment` where used; the clinical payload is typically `CHART:\n{note}` (or CONTEXT wrapping the note). Check rounds also see the **current accepted list** for that bucket so the model confirms or edits against prior Collect output.
+**Labeling:** light `DEFAULT` / `FOCUS` / `OUTPUT` / `CONTEXT` via `plain_segment` where used; the clinical payload is typically `CHART:\n{note}` (or CONTEXT wrapping the note). Check rounds also see the **current accepted list** for that bucket and keep or drop one proposed item. The exam banding call is unlabeled prose.
 
 ## Linking — list + handshake
+
+Full wording: [`bodies/linking/`](bodies/linking/README.md). Links to issues skip the handshake.
 
 | Call site | Role | Structural items inserted |
 |-----------|------|---------------------------|
