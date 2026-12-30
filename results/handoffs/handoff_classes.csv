@@ -1,0 +1,21 @@
+case,order,class,note
+scot_09_01,3,stop_removes_reason,Cetirizine stopped; Diprobase then stopped.
+scot_09_01,9,duplicate_or_covered_role,Risperidone switched in; trazodone then replaced.
+scot_09_04,12,regimen_fit,Linagliptin added; metformin then replaced with gliclazide.
+scot_09_05,7,duplicate_or_covered_role,Levetiracetam switched in; brivaracetam ruled out and valproate replaced with perampanel.
+scot_09_06,11,risk_or_interaction,Apixaban added; famotidine then added for bleeding risk.
+scot_09_06,14,regimen_fit,Tiotropium added; Clenil then replaced with formoterol.
+scot_09_06,22,regimen_fit,Empagliflozin added; pioglitazone then replaced with semaglutide.
+scot_09_07,10,regimen_fit,Amlodipine added; bendroflumethiazide then replaced with furosemide.
+scot_09_10,6,duplicate_or_covered_role,Pregabalin added; duloxetine then replaced.
+scot_09_10,7,duplicate_or_covered_role,Pregabalin added; tramadol then replaced. The same recommendation also states that duloxetine was stopped.
+scot_09_11,12,stop_removes_reason,Ferrous fumarate stopped; folic acid then stopped.
+scot_09_12,17,regimen_fit,Paracetamol and lidocaine switched in; Oxypro dose then reduced.
+scot_09_18,8,regimen_fit,Memantine added; donepezil dose then reduced.
+scot_09_21,14,regimen_fit,Clarithromycin added; intravenous antibiotics then replaced.
+scot_09_21,15,risk_or_interaction,Clarithromycin added; simvastatin then replaced because of the interaction.
+scot_09_22,10,stop_removes_reason,Co-codamol stopped; macrogol then stopped.
+scot_09_22,15,regimen_fit,Amlodipine added; furosemide then replaced with indapamide.
+scot_09_23,15,regimen_fit,Denosumab switched in; calcium and vitamin D then replaced with colecalciferol.
+scot_09_25,13,risk_or_interaction,Dexamethasone added and ketorolac switched in; omeprazole then replaced with pantoprazole.
+scot_09_26,8,duplicate_or_covered_role,Duloxetine switched in; sertraline then replaced.

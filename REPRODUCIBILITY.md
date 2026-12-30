@@ -13,6 +13,7 @@ How to check the Access article’s archive claims against this tree.
 | 305 RemedIA rows; 213 changes / 92 keeps | `results/rows_remedia.csv` (`action_class`) | 305 rows; 25 cases (no graded RemedIA rows for `scot_09_15`; article: 25 notes with RemedIA output) |
 | 305 baseline rows; 193 changes / 112 keeps | `results/rows_baseline.csv`; drop `scot_09_15` order 1 | The file has 306 rows. The dropped row names no target medication (see `results/README.md`) |
 | Handoff decisions with reasons; 20 later recommendations in 14 notes | `results/handoffs/`: count unique `(case,order)` with `kept=yes` in `handoff_decisions.csv` (see that folder’s README) | 20 rows / 14 notes |
+| Handoff classes: 3, 5, 9, and 3 | `results/handoffs/handoff_classes.csv` | Counts match `handoff_summary.csv` |
 | Case 4 linagliptin → gliclazide handoff | `rows_remedia.csv` `scot_09_04` orders 11–12; also `care_plans/remedia.xlsx` sheet `scot_09_04` | Present |
 | Raw per-case care plans, both arms | `results/care_plans/remedia.xlsx`, `baseline.xlsx` (sheet = case id) | 26 sheets each |
 | Teaching notes under OGL; authors not the publisher | `dataset/clinical_notes/`, `dataset/DATA_NOTICE.md` | 26 notes |
